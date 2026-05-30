@@ -18,12 +18,12 @@ canvas { display: block; width: 100%; height: 100%; }
 // ============================================================
 const CONFIG = {
     /* ---------- 星空背景 ---------- */
-    starCount: 600,            // 静态星数量
-    driftStarCount: 100,       // 飘动星数量
-    starMinSize: 0.4,
-    starMaxSize: 1.6,
-    driftSpeed: 0.12,           // 飘动速度
-    twinkleSpeed: 0.8,          // 闪烁速度
+    starCount: 1200,           // 静态星数量
+    driftStarCount: 300,       // 飘动星数量
+    starMinSize: 0.3,
+    starMaxSize: 2.2,
+    driftSpeed: 0.4,            // 飘动速度 (更快)
+    twinkleSpeed: 2.5,          // 闪烁速度 (更快)
 
     /* ---------- 星球粒子 ---------- */
     planetSurfaceCount: 2000,   // 表面粒子数
@@ -37,13 +37,17 @@ const CONFIG = {
     glowOpacity: 0.08,          // 辉光透明度
     innerOpacity: 0.35,         // 内部粒子透明度
 
+    /* ---------- 鼠标视差 (星星随鼠标流动) ---------- */
+    parallaxStrength: 12,        // 视差位移强度
+    parallaxSmooth: 0.06,        // 视差平滑速度
+
     /* ---------- 交互 ---------- */
-    dragSensitivity: 0.005,
-    expandSpeed: 0.04,          // 发散/收拢动画过渡速度
-    expandRange: [0.25, 2.2],   // [收拢极限, 发散极限]
-    hoverDetectRadius: 1.3,     // 悬停检测半径倍率 (相对于星球视觉半径)
-    hoverAmplitude: 2.5,        // 律动幅度 (px)
-    hoverFrequency: 2.0,        // 律动频率
+    dragSensitivity: 0.008,      // 拖拽旋转灵敏度
+    expandSpeed: 0.12,           // 发散/收拢动画过渡速度
+    expandRange: [0.2, 2.5],     // [收拢极限, 发散极限]
+    hoverDetectRadius: 1.4,      // 悬停检测半径倍率
+    hoverAmplitude: 4.0,         // 律动幅度 (px)
+    hoverFrequency: 3.5,         // 律动频率
 
     /* ---------- 自动旋转 ---------- */
     autoRotateSpeed: 0.002,
